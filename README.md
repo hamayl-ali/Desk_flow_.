@@ -6,15 +6,6 @@ The backend provides JWT-based authentication, role-based access control, tenant
 
 The frontend provides workspace registration, login, dashboard, ticket management, ticket details, pricing, and administrative interface pages.
 
-## Project Documentation
-
-- [API Documentation](docs/API.md)
-- [System Architecture](docs/architecture.md)
-- [Database Design](docs/database-design.md)
-- [Project Report](docs/PROJECT_REPORT.md)
-- [Live Demo Guide](docs/demo/DeskFlow_Live_Demo_Guide.docx)
-- [Screenshots and Demonstration Evidence](docs/screenshots/DeskFlow_Screenshots.pdf)
-
 ## 1. Project Objectives
 
 The main objectives of DeskFlow are:
